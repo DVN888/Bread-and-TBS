@@ -1,0 +1,22 @@
+object Form1: TForm1
+  Left = 1524
+  Height = 229
+  Top = 182
+  Width = 374
+  Caption = 'Form1'
+  DesignTimePPI = 144
+  Font.CharSet = ANSI_CHARSET
+  Font.Height = -24
+  Font.Name = 'Segoe UI Variable Text'
+  Font.Pitch = fpVariable
+  Font.Quality = fqDraft
+  LCLVersion = '4.0.0.4'
+  OnCreate = FormCreate
+  OnKeyPress = FormKeyPress
+  object Timer1: TTimer
+    Enabled = False
+    OnTimer = Timer1Timer
+    Left = 56
+    Top = 48
+  end
+end
