@@ -5,6 +5,6 @@ Bread(Fractal) refers to a YouTube video (https://www.youtube.com/watch?v=VsftZf
 
 `void` folder with contents and `bread.exe` needed. Run `bread.exe`.
 
-Don't use if epileptic.
+Don't use if epileptic. Especially one image (`SIL_HE.bmp`) has lots of flicker, because it is intentionally in a different file format than what the code assumes it should be. Thus, it seems like a corrupted file with a very special look I really like.
 
-Pretty fun personal project
+Pretty fun personal project :D
