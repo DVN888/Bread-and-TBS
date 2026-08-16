@@ -5,4 +5,6 @@ Bread(Fractal) refers to a YouTube video (https://www.youtube.com/watch?v=VsftZf
 
 `void` folder with contents and `bread.exe` needed. Run `bread.exe`.
 
+Don't use if epileptic.
+
 Pretty fun personal project
